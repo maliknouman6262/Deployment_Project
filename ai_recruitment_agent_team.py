@@ -517,6 +517,8 @@ def main() -> None:
                     print(f"DEBUG: Error occurred: {str(e)}")  # Debug
                     print(f"DEBUG: Error type: {type(e)}")  # Debug
                     import traceback
+import utils.transport
+import utils.session
                     print(f"DEBUG: Full traceback: {traceback.format_exc()}")  # Debug
                     st.error(f"An error occurred: {str(e)}")
                     st.error("Please try again or contact support.")
